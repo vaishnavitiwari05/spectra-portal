@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Spectra 2027</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="logo">Spectra<span>'27</span></a>
+      <button class="nav-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li class="nav-cta"><a href="register.html">Register Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Questions about events, sponsorship or accommodation? Write to us and we will reply within a day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <!-- ===== Contact details ===== -->
+        <div class="info-cards">
+          <div class="info-card"><div class="ic">📧</div><div><h3>Email</h3><p>spectra@college.edu.in</p></div></div>
+          <div class="info-card"><div class="ic">📞</div><div><h3>Phone</h3><p>+91 98765 43210 (10 AM – 6 PM)</p></div></div>
+          <div class="info-card"><div class="ic">📍</div><div><h3>Address</h3><p>Main Campus, Ghaziabad, Uttar Pradesh</p></div></div>
+          <p class="sample-note">Sample contact details — replace with your college's.</p>
+        </div>
+
+        <!-- ===== Contact form ===== -->
+        <form class="form-card" id="contactForm" novalidate>
+          <h2>Send a message</h2>
+          <div class="form-grid">
+            <div class="field" id="cnameField">
+              <label for="cname">Name *</label>
+              <input type="text" id="cname">
+              <span class="error-msg" id="cnameError"></span>
+            </div>
+            <div class="field" id="cemailField">
+              <label for="cemail">Email *</label>
+              <input type="email" id="cemail">
+              <span class="error-msg" id="cemailError"></span>
+            </div>
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic">
+                <option>General enquiry</option>
+                <option>Event rules</option>
+                <option>Sponsorship</option>
+                <option>Accommodation</option>
+              </select>
+            </div>
+            <div class="field" id="messageField">
+              <label for="message">Message *</label>
+              <textarea id="message" maxlength="500" placeholder="How can we help?"></textarea>
+              <span class="char-count" id="charCount">0 / 500</span>
+              <span class="error-msg" id="messageError"></span>
+            </div>
+            <button class="btn btn--primary full-width" type="submit">Send Message</button>
+            <p class="form-msg" id="formMsg"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FAQ: <details> opens and closes on click without any JavaScript ===== -->
+    <section class="section section--alt faq">
+      <div class="container narrow">
+        <h2>Frequently Asked Questions</h2>
+        <details><summary>Can students from other colleges take part?</summary><p>Yes. All events are open to students of any college. Carry your college ID card.</p></details>
+        <details><summary>How do I pay the registration fee?</summary><p>Register online to get your ID, then pay at the help desk on Day 1 (cash or UPI).</p></details>
+        <details><summary>Can I register for more than one event?</summary><p>Yes, as long as the timings don't clash. Check the schedule on the Events page.</p></details>
+        <details><summary>Will I get a certificate?</summary><p>All participants get e-certificates. Winners get printed certificates at the prize distribution.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2027 Spectra Organising Committee · spectra@college.edu.in</span>
+      <span class="sample-note">Student project · sample event data</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

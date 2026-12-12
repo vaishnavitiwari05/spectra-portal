@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectra 2027 — College Fest Portal</title>
+  <meta name="claude:search" content="A responsive college festival portal for Spectra 2027 with a countdown, featured events, announcements and links to event listings, registration, gallery and contact pages. Dark, colourful festival styling with gradient accents. Also called a college fest website or event management portal.">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation (same on every page) ===== -->
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="logo">Spectra<span>'27</span></a>
+      <button class="nav-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a href="register.html">Register Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero section ===== -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Annual Techno-Cultural Fest</span>
+        <h1>Spectra <span class="grad">2027</span></h1>
+        <p class="lead">Three days of hackathons, robots, music, dance, workshops and e-sports. Build something, perform something, win something.</p>
+        <div class="hero-meta">
+          <span>📅 18–20 February 2027</span>
+          <span>📍 Main Campus, Ghaziabad</span>
+          <span>🎟️ 14 events</span>
+        </div>
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn--primary">Register Now →</a>
+          <a href="events.html" class="btn btn--ghost">Explore Events</a>
+        </div>
+
+        <!-- Countdown (numbers filled by home.js) -->
+        <p class="eyebrow countdown-label">Fest begins in</p>
+        <div class="countdown">
+          <div><strong id="days">0</strong><span>Days</span></div>
+          <div><strong id="hours">0</strong><span>Hours</span></div>
+          <div><strong id="minutes">0</strong><span>Mins</span></div>
+          <div><strong id="seconds">0</strong><span>Secs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Announcement ticker (filled by home.js) ===== -->
+    <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+
+    <!-- ===== Fest in numbers ===== -->
+    <section class="section">
+      <div class="container stats">
+        <div class="stat"><strong>14</strong><span>Events across 5 tracks</span></div>
+        <div class="stat"><strong>3000+</strong><span>Expected participants</span></div>
+        <div class="stat"><strong>40+</strong><span>Colleges invited</span></div>
+        <div class="stat"><strong>3</strong><span>Days of non-stop action</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Featured events (filled by home.js) ===== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Don't miss</span>
+            <h2>Featured Events</h2>
+          </div>
+          <a href="events.html" class="btn btn--ghost btn--sm">View all events →</a>
+        </div>
+        <div class="event-grid" id="featuredEvents"></div>
+      </div>
+    </section>
+
+    <!-- ===== Announcements (filled by home.js) ===== -->
+    <section class="section">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Latest updates</span>
+          <h2>Announcements</h2>
+          <ul class="announce-list" id="announceList"></ul>
+        </div>
+        <aside class="form-card">
+          <span class="eyebrow">About the fest</span>
+          <h3>Built by students, for students</h3>
+          <p class="muted">Spectra is run by the student council and the technical and cultural clubs. Every year it brings together engineers, artists and athletes from colleges across the region.</p>
+          <a href="contact.html" class="btn btn--ghost btn--sm">Get in touch</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2027 Spectra Organising Committee · spectra@college.edu.in</span>
+      <span class="sample-note">Student project · sample event data</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

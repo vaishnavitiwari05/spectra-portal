@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Spectra 2027</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="logo">Spectra<span>'27</span></a>
+      <button class="nav-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a href="register.html">Register Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Event Gallery</h1>
+        <p>Moments from Spectra 2025 and 2026. Click any tile to open it full screen.</p>
+        <p class="sample-note">Tiles are placeholders — replace them with real photos.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="chips gallery-chips">
+          <button class="chip active" data-category="all">All</button>
+          <button class="chip" data-category="cultural">Cultural</button>
+          <button class="chip" data-category="technical">Technical</button>
+          <button class="chip" data-category="sports">Sports</button>
+        </div>
+        <div class="gallery" id="galleryGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Lightbox (full-screen viewer) ===== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <div class="lb-frame">
+      <div class="lb-art" id="lbArt"></div>
+      <div class="lb-info">
+        <div><h3 id="lbTitle"></h3><p id="lbInfo"></p></div>
+        <span class="hint" id="lbCount"></span>
+      </div>
+    </div>
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2027 Spectra Organising Committee · spectra@college.edu.in</span>
+      <span class="sample-note">Student project · sample event data</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

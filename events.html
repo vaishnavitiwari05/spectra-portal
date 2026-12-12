@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events & Schedule — Spectra 2027</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="logo">Spectra<span>'27</span></a>
+      <button class="nav-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a href="register.html">Register Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Events &amp; Schedule</h1>
+        <p>Technical, cultural, sports, workshops and gaming. Filter by category, search by name, then register in one click.</p>
+      </div>
+    </section>
+
+    <!-- ===== Event listings ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <!-- data-category tells events.js which category to show -->
+          <div class="chips">
+            <button class="chip active" data-category="all">All</button>
+            <button class="chip" data-category="technical">Technical</button>
+            <button class="chip" data-category="cultural">Cultural</button>
+            <button class="chip" data-category="sports">Sports</button>
+            <button class="chip" data-category="workshop">Workshops</button>
+            <button class="chip" data-category="gaming">Gaming</button>
+          </div>
+          <input type="search" id="searchBox" class="search" placeholder="🔍 Search events or venues…">
+        </div>
+        <p class="result-count" id="resultCount"></p>
+        <div class="event-grid" id="eventsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Schedule ===== -->
+    <section class="section section--alt" id="schedule">
+      <div class="container">
+        <span class="eyebrow">Plan your days</span>
+        <h2>Fest Schedule</h2>
+        <div class="tabs">
+          <button class="tab" data-day="1">Day 1 <small>Thu, 18 Feb</small></button>
+          <button class="tab" data-day="2">Day 2 <small>Fri, 19 Feb</small></button>
+          <button class="tab" data-day="3">Day 3 <small>Sat, 20 Feb</small></button>
+        </div>
+        <ol class="timeline" id="scheduleList"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2027 Spectra Organising Committee · spectra@college.edu.in</span>
+      <span class="sample-note">Student project · sample event data</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>
