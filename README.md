@@ -2,7 +2,7 @@
 
 A responsive website for a college festival, built with **HTML5, CSS3 and JavaScript** only (no frameworks).
 
-**Author:** Vaishnavi Tiwari, B.Tech CSE (AI & ML), ABES Engineering College
+**Author:** Vaishnavi Tiwari, B.Tech CSE- AIML, ABES Engineering College
 
 > Event names, dates and contacts are sample data. Edit `js/data.js` to change them.
 
